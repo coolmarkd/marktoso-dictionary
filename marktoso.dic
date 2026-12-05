@@ -1,4 +1,4 @@
-163
+164
 ADClients
 Ansible
 AP/S
@@ -31,6 +31,7 @@ csv
 CSV/S
 Ctrl
 dataframe
+datastore/S
 dev
 Digicert
 distro
@@ -46,7 +47,7 @@ env
 Evolveum
 Geocities
 GitHub
-gitignore
+gitignore/D
 Gradia
 hAP/M
 hmac
@@ -112,7 +113,7 @@ png
 pomodoro
 postgres
 procedural/S
-proxmox
+proxmox/M
 PSDrive
 pubkey
 pyplot
