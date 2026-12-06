@@ -1,4 +1,4 @@
-164
+167
 ADClients
 Ansible
 AP/S
@@ -17,6 +17,7 @@ buildfile
 CA/S
 callout/S
 Certbot
+cleartext
 cmd
 cmdlet/S
 colab
@@ -35,6 +36,7 @@ datastore/S
 dev
 Digicert
 distro
+DLL/S
 dns
 DNSes
 dnsmasq
@@ -44,7 +46,7 @@ dotnet
 else/M
 Entra
 env
-Evolveum
+Evolveum/M
 Geocities
 GitHub
 gitignore/D
@@ -71,6 +73,7 @@ jpg
 kanban
 kaneo
 Kerberos
+keystore/S
 Keycloak
 lookup/S
 MacBook
